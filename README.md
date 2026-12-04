@@ -300,3 +300,5 @@ Only names are listed; values live in `.env`, which is never committed. See `.en
 ## 👥 Team
 
 **DEV BYTES** — Jain University, Faculty of Engineering & Technology, Bengaluru.
+
+- **Ugesh Kumar**: built the entire backend (Fastify API, stock reservation, outbox, Kafka and OpenSearch integration) and integrated it with the frontend.
